@@ -40,6 +40,7 @@ Practitioner playbooks that compile the above into ways of working.
 - [People + AI Guidebook](https://pair.withgoogle.com/guidebook/) - Google PAIR's design-led guidance. Useful when product and design need a shared vocabulary with engineering.
 - [IBM AI Ethics](https://www.ibm.com/impact/ai-ethics) - Board-level governance shape, helpful when standing up an AI ethics committee.
 - [ICO Guidance on AI and Data Protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) - The UK regulator's own AI auditing framework, essential for any UK programme.
+- [Yople agent inventory review](https://yople.org/workflows/ai-governance-review) - A practice case for spotting a gap in evaluation coverage even when the report count matches the number of active agents.
 
 ## Runtime Governance Tooling
 
