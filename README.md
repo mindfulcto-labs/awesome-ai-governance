@@ -73,6 +73,7 @@ The evidence layer regulators will ask for. Langfuse, listed under Evaluation an
 
 - [OpenTelemetry Generative AI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) - The emerging standard for tracing LLM calls. Cross-vendor, cross-stack.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OTel-based observability built specifically for LLM workloads.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Verifies signed AI evidence archives offline, so an auditor can check archive signatures and integrity independently of the service that produced them.
 - [Screening Decisions Profile](https://github.com/Allowly-AI/screening-decisions-profile) - Open employment-screening receipt specification with cross-implementation validators, useful when a signed decision trail must be checked outside its source system.
 
 ## AIBOM and Provenance
